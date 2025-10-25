@@ -1,0 +1,28 @@
+#corpo {
+    background-color: white;
+}
+header{
+    background-color: blue;
+}
+h1 {
+    text-align: left;
+    color:black;
+}
+.nossoMenu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.nossoMenu li {
+    margin: 0 15px;
+}
+.nossoMenu a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+.nossoMenu a:hover {
+    background-color: blue;
+}
